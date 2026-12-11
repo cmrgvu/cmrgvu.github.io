@@ -145,7 +145,6 @@ newsletter:
 # Collections
 # -----------------------------------------------------------------------------
 
-
 collections:
   pages:
     output: true
