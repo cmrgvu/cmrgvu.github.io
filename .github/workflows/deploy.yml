@@ -88,12 +88,25 @@ jobs:
           valueFile: "_config.yml"
           propertyPath: "giscus.repo"
           value: ${{ github.repository }}
-      - name: Install and Build 🔧
+       - name: Install and Build 🔧
         run: |
           sudo apt-get update && sudo apt-get install -y imagemagick
           pip3 install --upgrade nbconvert
           export JEKYLL_ENV=production
           bundle exec jekyll build
+
+      - name: Check Generated Blog Pages 🔍
+        run: |
+          echo "Checking source files..."
+          ls -la _pages/
+          ls -la blog-posts/ || true
+
+          echo "Checking generated blog pages..."
+          find _site -type f | grep -Ei 'smart-deregulation|becoming-choice-architects' || true
+
+          echo "Checking generated blog-posts folder..."
+          ls -la _site/blog-posts/ || true
+          
       - name: Purge unused CSS 🧹
         run: |
           npm install -g purgecss
