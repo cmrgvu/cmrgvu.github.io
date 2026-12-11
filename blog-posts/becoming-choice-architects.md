@@ -1,6 +1,6 @@
 ---
 layout: page_vu
-permalink: /blog-posts/becoming-choice-architects/
+permalink: _pages/becoming-choice-architects.md
 title: Becoming Choice Architects
 description: The Power of the Nudge in Policy Making
 nav: false
