@@ -145,7 +145,10 @@ newsletter:
 # Collections
 # -----------------------------------------------------------------------------
 
+
 collections:
+  pages:
+    output: true
   books:
     output: true
   news:
@@ -154,6 +157,7 @@ collections:
     output: true
   projects:
     output: true
+
 
     #collections:
   #news:
