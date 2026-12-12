@@ -1,7 +1,7 @@
 
 ---
 layout: page_vu
-permalink: /blog-posts/smart-deregulation/
+permalink: /smart-deregulation/
 title: India Needs to Deregulate Smart, Not Fast
 description: Regulatory Impact Assessments are the solution
 nav: false
