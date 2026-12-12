@@ -5,7 +5,6 @@ permalink: /smartderegulation/
 title: India Needs to Deregulate Smart, Not Fast
 description:
 nav: false
-nav_order: 26
 page_icon: 
 ---
 
