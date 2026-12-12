@@ -1,10 +1,11 @@
 
 ---
 layout: page_vu
-permalink: /smart-deregulation/
+permalink: /smartderegulation/
 title: India Needs to Deregulate Smart, Not Fast
-description: Regulatory Impact Assessments are the solution
+description:
 nav: false
+page_icon: 
 ---
 
 # India needs to deregulate smart, not fast: RIAs are the solution
