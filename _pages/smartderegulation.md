@@ -1,4 +1,3 @@
-
 ---
 layout: page_vu
 permalink: /smartderegulation/
@@ -7,7 +6,6 @@ description:
 nav: false
 page_icon: 
 ---
-
 # India needs to deregulate smart, not fast: RIAs are the solution
 
 **Prof. Roopa Madhav and Avi Singh Majithia**
