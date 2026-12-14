@@ -27,8 +27,7 @@ page_icon:
                     <h3>India Needs to Deregulate Smart, Not Fast</h3>
 
                     <div class="vu-blog-date">
-                        <i class="fa-regular fa-calendar-days"></i>
-                        <span>By Prof. Roopa Madhav and Avi Singh Majithia</span>
+                       <span>By Prof. Roopa Madhav and Avi Singh Majithia</span>
                     </div>
 
                     <p>
@@ -58,11 +57,8 @@ page_icon:
                     <h3>Becoming Choice Architects</h3>
 
                     <div class="vu-blog-date">
-                        <i class="fa-regular fa-calendar-days"></i>
-                  <span>By P.G. Babu, Roopa Madhav, Avi Singh Majithia</span>
-
-
-                    </div>
+                   <span>By P.G. Babu, Roopa Madhav, Avi Singh Majithia</span>
+                     </div>
 
                     <p>
                         What began as a guide to healthy eating- the USDA’s iconic food pyramid- ended up only confusing the people it was trying to help. The U.S. Department of Agriculture (USDA) created it in 1992...
