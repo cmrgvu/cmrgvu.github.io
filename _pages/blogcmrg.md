@@ -55,7 +55,7 @@ page_icon:
 
                 <div class="vu-blog-content">
 
-                    <h3>Becoming Choice Architects:</h3>
+                    <h3>Becoming Choice Architects</h3>
 
                     <div class="vu-blog-date">
                         <i class="fa-regular fa-calendar-days"></i>
