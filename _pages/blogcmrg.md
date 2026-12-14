@@ -94,7 +94,7 @@ page_icon:
 
 .vu-blogs-section {
     width: 100% !important;
-    padding: 40px 0 !important;
+    padding: 0px 0 !important;
 
     overflow: hidden;
 }
