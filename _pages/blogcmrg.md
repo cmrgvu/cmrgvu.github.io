@@ -55,7 +55,7 @@ page_icon:
 
                 <div class="vu-blog-content">
 
-                    <h3>Becoming Choice Architects: The Power of the Nudge in Policy Making (2025)</h3>
+                    <h3>Becoming Choice Architects:</h3>
 
                     <div class="vu-blog-date">
                         <i class="fa-regular fa-calendar-days"></i>
@@ -95,13 +95,13 @@ page_icon:
 .vu-blogs-section {
     width: 100% !important;
     padding: 40px 0 !important;
-    background: #f7f8fa;
+
     overflow: hidden;
 }
 
 .vu-blogs-container {
-    width: 92% !important;
-    max-width: 1740px !important;
+
+
     margin: 0 auto !important;
     padding: 0 !important;
 }
@@ -249,6 +249,7 @@ page_icon:
     font-size: 25px;
     line-height: 1;
     transition: transform 0.3s ease;
+    color: white !important;
 }
 
 .vu-blogs-section .vu-blog-btn:hover span {
