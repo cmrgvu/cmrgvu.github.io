@@ -5,70 +5,384 @@ title: Blog
 description:
 nav: false
 nav_order: 6
-page_icon: 
+page_icon:
 ---
+<section class="vu-blogs-section">
+    <div class="vu-blogs-container">
 
-<strong><ins>Becoming Choice Architects: The Power of the Nudge in Policy Making (2025)</ins></strong>
-<br>
-<ins>P.G. Babu, Roopa Madhav, Avi Singh Majithia</ins>
-<p style="text-align: justify;">
-What began as a guide to healthy eating- the USDA’s iconic food pyramid- ended up only confusing the people it was trying to help. The U.S. Department of Agriculture (USDA) created it in 1992, dividing it into six sections containing information about the types of foods the average American should be consuming per day. Even after the USDA updated it in 2005, the average American continued to find it largely incomprehensible in helping decide how to create a balanced meal. 
-<br>
-<br>
-<img align="center" src="/assets/img/Blog1_1.jpg" alt="The USDA Food Pyramid (2005) " width="450"/>
+        <div class="vu-blogs-grid">
 
-<i>The USDA Food Pyramid (2005)</i>
-<br>
-<br>
-Cass Sunstein, a notable economist working with the government at the time said that the solution was an easier graphic, that helped parents understand the elements of a balanced diet better and would require lesser mental effort to interpret. This introduced MyPlate. 
-<br>
-<br>
-<img align="center" src="/assets/img/Blog1_2.png" alt="USDA MyPlate Graphic" width="450"/>
+            <!-- BLOG 1 -->
+            <article class="vu-blog-card">
 
-<i>USDA MyPlate Graphic</i>
-<br>
-<br>
-According to Sunstein, one of the authors (with Richard Thaler) of Nudge, a book on choice architecture and behavioural economics, changing this graphic was not a minor detail. For government policy and regulations to be effective, policymakers must present them in an easy-to-understand manner.
-<br>
-<br>
-Nudges are a part of behavioural economics tools, that combines psychology and economics to better understand, how and why people behave the way they do. At its core, behavioural economics seeks to understand how real people actually behave, and then to design policies that align with those real-world tendencies.
-<br>
-<br>
-Policymakers craft behavioural change through three means- coercion, inducements and nudges. A nudge is any small change to the choice architecture—the context in which people make decisions—that predictably alters behaviour without forbidding options or significantly changing economic incentives. 
-<br>
-<br>
-Nudges do not limit or eliminate options. Instead, they encourage behavioural change by making good decisions more attractive or easier to make. Nudges are often simple changes or rules – making new policy sign-ups easier by using simplified forms, changing the default rules to automatically opt-in (automatic enrolment, for example) and using social norm prompts to highlight compliance by one’s peers. 
-<br>
-<br>
-Since the launch of the UK’s Nudge Unit in 2010 and the US Social and Behavioural Sciences Team shortly thereafter, governments worldwide have incorporated behavioural tools into their policy toolkits. In India as well, the NITI Aayog established the Behavioural Insights Unit (BIU) in 2019. State BIUs set up in Bihar and Uttar Pradesh conducted on-ground research and tested behaviourally designed interventions. 
-<br>
-<br>
-Currently, in collaboration with development partners, authorities are applying behavioural insights to boost the Aspirational Districts Programme (ADP) in India. Launched in 2018, the programme focuses on boosting growth across 5 verticals (health and nutrition, financial inclusion, skill development, agriculture and water resources, and basic infrastructure) in 112 districts across India. 
-<br>
-<br>
-Nudges have known benefits—they provide a low-cost model to effect change and often signal to influence behaviour (advertisement on social norms, for example). They also have the potential for very high cost-benefit ratios, as in the case of the switch to MyPlate from the Food Pyramid. And despite wanting to influence behaviour, nudges maintain the freedom of choice. They present options but do not force them upon the individual citizen. 
-<br>
-<br>
-In Indian policy as well, we have multiple examples of nudges being used effectively. Within government programs, authorities have used behavioural insights and associated nudges in high-profile schemes such as the Swachh Bharat Mission, which focuses on eliminating open defecation through community-monitoring dashboards, public pledges and advertisements reinforcing new social norms. The ‘Give It Up’ LPG campaign also utilized social norm prompts and default rules to influence behaviour. Above-poverty-line consumers received a simple prompt asking them to give up their LPG subsidies that would give BPL households a gas connection. This led to 10 million sign-ups by people giving up their LPG subsidy. 
-<br>
-<br>
-Adopting nudge policies at the grassroots level then, has the potential to enable faster responses to behavioural nudges, conduct real-time analysis of effected change, and design more responsive policies. The existing ADP framework can support this, to influence and bring out positive change in farming practices. To start with, Krishi Vigyan Kendras (KVKs) should staff officers trained to spot local biases and design pilots. 
-<br>
-<br>
-Authorities can push policy initiatives through social norm prompts to improve adoption and compliance. For example, to push greater adoption of eNAM (National Agriculture Market) to boost revenue, we should utilize messaging in the form of bulletin boards or SMSs. A message like - “Last season, 70% of your village sold through eNAM and earned ₹2,500 more on average.” - will boost sign-ups.
-<br>
-<br>
-Nudge policies at the local and decentralised level are necessary and should be guided by the following key principles: 
-<br>
-<ul>
-<li>Choice architects need to understand the biases that impact their target population. For example, financial inclusion schemes need to understand the biases that exist around female financial literacy.</li>
-<li>Choice architects need to understand that the nudge policies make assumptions about the social preferences. A baseline understanding of local preferences at the local level is easier to obtain and targeting populations at the local level is easier. For instance, public health nudges at the local level are easier to identify based on local populations and their regular health goals.</li>
-<li>Gathering data at the local level is easier than at a national scale. Designing nudges at the local level will be less time consuming than at the national scale.</li>
-<li>Understanding of local conditions can also benefit in tailoring better nudge policies, such as climate change mitigation and adaptation measure.</li>
-</ul>
+                <div class="vu-blog-image">
+                    <img
+                        src="https://vidyashilp.edu.in/wp-content/uploads/2026/12/Policy-Hub_-From-Governance-to-Growth.png"
+                        alt="Policy Hub - From Governance to Growth"
+                        loading="lazy">
+                </div>
 
-Nudges, however, have their limitations as well. There are ethical considerations when designing nudge policies as they carry a risk of manipulation. Nudges can have unintended consequences, contrary to the preferred policy decision. Making organ donation the default option is a tried and tested method. However, when the government in the Netherlands changed the way citizens consent to donate organs (default opt-in), an equal number of citizens refused to donate as those who signed up to donate. Finally, while nudge theory can influence behaviour, it cannot do so in every context. Operating at a hyper-localized scale like the village- and district-level means that while a policy nudge may work in that specific context, it will not necessarily scale as is to the national level.
-<br>
-<br>
-Having said that, overwhelmingly, nudges show positive policy impacts. Behavioural economics, on a whole, offers India a time-tested framework to refine policy at every level. From national- level schemes to block-level services, nudges can bridge the gap between good intentions and on-ground action. 
-</p>
+                <div class="vu-blog-content">
+
+                    <h3>India Needs to Deregulate Smart, Not Fast</h3>
+
+                    <div class="vu-blog-date">
+                        <i class="fa-regular fa-calendar-days"></i>
+                        <span>By Prof. Roopa Madhav and Avi Singh Majithia</span>
+                    </div>
+
+                    <p>
+                       In recent years, India has cut over 47,000 compliance requirements but no one checked which were worth keeping. Regulation in India has had a problem-solving approach when it comes to legislation...
+                    </p>
+
+                    <a href="https://cmrgvu.github.io/smartderegulation" class="vu-blog-btn">
+                        Read More <span>&#8594;</span>
+                    </a>
+
+                </div>
+            </article>
+
+
+            <!-- BLOG 2 -->
+            <article class="vu-blog-card">
+
+                <div class="vu-blog-image">
+                    <img
+                        src="https://vidyashilp.edu.in/wp-content/uploads/2026/12/Choosing-the-Better-Path_-Behavioral-Nudges.png"
+                        alt="Choosing the Better Path - Behavioral Nudges"
+                        loading="lazy">
+                </div>
+
+                <div class="vu-blog-content">
+
+                    <h3>Becoming Choice Architects: The Power of the Nudge in Policy Making (2025)</h3>
+
+                    <div class="vu-blog-date">
+                        <i class="fa-regular fa-calendar-days"></i>
+                  <span>By P.G. Babu, Roopa Madhav, Avi Singh Majithia</span>
+
+
+                    </div>
+
+                    <p>
+                        What began as a guide to healthy eating- the USDA’s iconic food pyramid- ended up only confusing the people it was trying to help. The U.S. Department of Agriculture (USDA) created it in 1992...
+                    </p>
+
+                    <a href="https://cmrgvu.github.io/becomingchoice/" class="vu-blog-btn">
+                        Read More <span>&#8594;</span>
+                    </a>
+
+                </div>
+            </article>
+
+        </div>
+
+    </div>
+</section>
+
+
+<style>
+
+/* =================================
+   BLOG SECTION - BASE
+================================= */
+
+.vu-blogs-section,
+.vu-blogs-section * {
+    box-sizing: border-box !important;
+}
+
+.vu-blogs-section {
+    width: 100% !important;
+    padding: 40px 0 !important;
+    background: #f7f8fa;
+    overflow: hidden;
+}
+
+.vu-blogs-container {
+    width: 92% !important;
+    max-width: 1740px !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+}
+
+/* =================================
+   GRID
+================================= */
+
+.vu-blogs-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 32px !important;
+    width: 100% !important;
+    align-items: stretch !important;
+}
+
+/* =================================
+   CARD
+================================= */
+
+.vu-blogs-section .vu-blog-card {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #fff;
+    display: flex !important;
+    flex-direction: column !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    overflow: hidden;
+}
+
+/* =================================
+   IMAGE
+================================= */
+
+.vu-blogs-section .vu-blog-image {
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.vu-blogs-section .vu-blog-image img {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: 100% !important;
+    object-fit: cover !important;
+    object-position: center;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* =================================
+   CONTENT
+================================= */
+
+.vu-blogs-section .vu-blog-content {
+    width: 100% !important;
+    padding: 25px 28px 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    flex-grow: 1 !important;
+    min-width: 0;
+}
+
+/* TITLE */
+
+.vu-blogs-section .vu-blog-content h3 {
+    color: #a51f3b !important;
+    font-size: clamp(20px, 1.6vw, 29px) !important;
+    font-weight: 700 !important;
+    line-height: 1.4 !important;
+    margin: 0 0 25px !important;
+    padding: 0 !important;
+    min-height: 0 !important;
+    overflow-wrap: anywhere;
+}
+
+/* DATE */
+
+.vu-blogs-section .vu-blog-date {
+    display: flex !important;
+    align-items: center !important;
+    flex-wrap: wrap !important;
+    gap: 9px !important;
+    color: #a51f3b !important;
+    font-size: clamp(14px, 1.1vw, 20px) !important;
+    font-style: italic;
+    font-weight: 600;
+    margin-bottom: 22px !important;
+}
+
+.vu-blogs-section .vu-blog-date i {
+    font-size: 19px !important;
+}
+
+/* DESCRIPTION */
+
+.vu-blogs-section .vu-blog-content p {
+    color: #858c8e !important;
+    font-size: clamp(15px, 1.15vw, 20px) !important;
+    line-height: 1.7 !important;
+    margin: 0 0 28px !important;
+    padding: 0 !important;
+    min-height: 0 !important;
+    overflow-wrap: anywhere;
+}
+
+/* =================================
+   BUTTON
+================================= */
+
+.vu-blogs-section .vu-blog-btn {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 12px !important;
+    width: fit-content !important;
+    max-width: 100% !important;
+    padding: 14px 25px !important;
+    margin: auto 0 0 !important;
+
+    background: #bd382b !important;
+    color: #ffffff !important;
+    border-radius: 8px !important;
+
+    font-size: 18px !important;
+    font-weight: 600 !important;
+    text-decoration: none !important;
+    white-space: nowrap !important;
+
+    transition: all 0.3s ease;
+}
+
+.vu-blogs-section .vu-blog-btn:hover {
+    background: #98232d !important;
+    color: #fff !important;
+}
+
+.vu-blogs-section .vu-blog-btn span {
+    font-size: 25px;
+    line-height: 1;
+    transition: transform 0.3s ease;
+}
+
+.vu-blogs-section .vu-blog-btn:hover span {
+    transform: translateX(5px);
+}
+
+/* =================================
+   LAPTOP
+================================= */
+
+@media screen and (max-width: 1200px) {
+
+    .vu-blogs-grid {
+        gap: 22px !important;
+    }
+
+    .vu-blogs-section .vu-blog-content {
+        padding: 22px 20px 0 !important;
+    }
+
+}
+
+/* =================================
+   TABLET
+================================= */
+
+@media screen and (max-width: 991px) {
+
+    .vu-blogs-container {
+        width: 94% !important;
+    }
+
+    .vu-blogs-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 22px !important;
+    }
+
+    .vu-blogs-section .vu-blog-content h3 {
+        font-size: 23px !important;
+    }
+
+    .vu-blogs-section .vu-blog-content p {
+        font-size: 17px !important;
+    }
+
+}
+
+/* =================================
+   MOBILE
+================================= */
+
+@media screen and (max-width: 767px) {
+
+    .vu-blogs-section {
+        padding: 25px 0 !important;
+    }
+
+    .vu-blogs-container {
+        width: 92% !important;
+        max-width: 100% !important;
+    }
+
+    .vu-blogs-grid {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 25px !important;
+    }
+
+    .vu-blogs-section .vu-blog-card {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    .vu-blogs-section .vu-blog-image {
+        width: 100% !important;
+        aspect-ratio: 16 / 9 !important;
+        height: auto !important;
+    }
+
+    .vu-blogs-section .vu-blog-content {
+        padding: 20px 18px 22px !important;
+    }
+
+    .vu-blogs-section .vu-blog-content h3 {
+        font-size: 22px !important;
+        line-height: 1.4 !important;
+        margin-bottom: 18px !important;
+    }
+
+    .vu-blogs-section .vu-blog-date {
+        font-size: 15px !important;
+        margin-bottom: 16px !important;
+        gap: 8px !important;
+    }
+
+    .vu-blogs-section .vu-blog-date i {
+        font-size: 17px !important;
+    }
+
+    .vu-blogs-section .vu-blog-content p {
+        font-size: 16px !important;
+        line-height: 1.65 !important;
+        margin-bottom: 22px !important;
+    }
+
+    .vu-blogs-section .vu-blog-btn {
+        font-size: 16px !important;
+        padding: 13px 20px !important;
+    }
+
+}
+
+/* =================================
+   SMALL MOBILE
+================================= */
+
+@media screen and (max-width: 380px) {
+
+    .vu-blogs-container {
+        width: 94% !important;
+    }
+
+    .vu-blogs-section .vu-blog-content {
+        padding: 17px 15px 20px !important;
+    }
+
+    .vu-blogs-section .vu-blog-content h3 {
+        font-size: 20px !important;
+    }
+
+    .vu-blogs-section .vu-blog-content p {
+        font-size: 15px !important;
+    }
+
+}
+
+</style>
